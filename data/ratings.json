@@ -1808,22 +1808,6 @@
     "matches_played": 20
   },
   {
-    "player_id": "266671",
-    "name": "Laura Samson",
-    "tour": "WTA",
-    "elo_overall": 1615.7,
-    "elo_hard": 1454.5,
-    "elo_clay": 1594,
-    "elo_grass": 1535.3,
-    "hold_pct": 0.597,
-    "break_pct": 0.542,
-    "form_score": 0.6,
-    "form_json": "[0,0,0,1,1,1,1,0,1,1]",
-    "current_rank": 110,
-    "current_rank_points": 697,
-    "matches_played": 25
-  },
-  {
     "player_id": "106401",
     "name": "Nick Kyrgios",
     "tour": "ATP",
@@ -2192,6 +2176,22 @@
     "matches_played": 21
   },
   {
+    "player_id": "220699",
+    "name": "Julia Riera",
+    "tour": "WTA",
+    "elo_overall": 1593.7,
+    "elo_hard": 1480.4,
+    "elo_clay": 1600.7,
+    "elo_grass": 1488.6,
+    "hold_pct": 0.628,
+    "break_pct": 0.367,
+    "form_score": 0.7,
+    "form_json": "[0,1,1,1,1,0,0,1,1,1]",
+    "current_rank": 139,
+    "current_rank_points": 558,
+    "matches_played": 43
+  },
+  {
     "player_id": "238184",
     "name": "Tereza Valentova",
     "tour": "WTA",
@@ -2382,6 +2382,22 @@
     "current_rank": 67,
     "current_rank_points": 835,
     "matches_played": 172
+  },
+  {
+    "player_id": "266671",
+    "name": "Laura Samson",
+    "tour": "WTA",
+    "elo_overall": 1589,
+    "elo_hard": 1454.5,
+    "elo_clay": 1579.4,
+    "elo_grass": 1535.3,
+    "hold_pct": 0.597,
+    "break_pct": 0.542,
+    "form_score": 0.6,
+    "form_json": "[0,0,1,1,1,1,0,1,1,0]",
+    "current_rank": 110,
+    "current_rank_points": 697,
+    "matches_played": 26
   },
   {
     "player_id": "211684",
@@ -2654,22 +2670,6 @@
     "current_rank": 77,
     "current_rank_points": 757,
     "matches_played": 60
-  },
-  {
-    "player_id": "220699",
-    "name": "Julia Riera",
-    "tour": "WTA",
-    "elo_overall": 1578.6,
-    "elo_hard": 1480.4,
-    "elo_clay": 1591.4,
-    "elo_grass": 1488.6,
-    "hold_pct": 0.628,
-    "break_pct": 0.367,
-    "form_score": 0.7,
-    "form_json": "[1,0,1,1,1,1,0,0,1,1]",
-    "current_rank": 139,
-    "current_rank_points": 558,
-    "matches_played": 42
   },
   {
     "player_id": "215936",
@@ -5216,22 +5216,6 @@
     "matches_played": 9
   },
   {
-    "player_id": "214189",
-    "name": "Alicia Herrero Linana",
-    "tour": "WTA",
-    "elo_overall": 1523.8,
-    "elo_hard": 1500,
-    "elo_clay": 1512,
-    "elo_grass": 1500,
-    "hold_pct": 0.75,
-    "break_pct": 0.101,
-    "form_score": 0.67,
-    "form_json": "[0,1,1]",
-    "current_rank": 402,
-    "current_rank_points": 153,
-    "matches_played": 3
-  },
-  {
     "player_id": "106071",
     "name": "Bernard Tomic",
     "tour": "ATP",
@@ -5390,6 +5374,22 @@
     "current_rank": 605,
     "current_rank_points": 61,
     "matches_played": 1
+  },
+  {
+    "player_id": "201478",
+    "name": "Varvara Lepchenko",
+    "tour": "WTA",
+    "elo_overall": 1522,
+    "elo_hard": 1455.2,
+    "elo_clay": 1532,
+    "elo_grass": 1500,
+    "hold_pct": 0.612,
+    "break_pct": 0.297,
+    "form_score": 0.7,
+    "form_json": "[1,1,1,1,0,0,0,1,1,1]",
+    "current_rank": 169,
+    "current_rank_points": 450,
+    "matches_played": 23
   },
   {
     "player_id": "206782",
@@ -6576,22 +6576,6 @@
     "matches_played": 16
   },
   {
-    "player_id": "214604",
-    "name": "Maria Lourdes Carle",
-    "tour": "WTA",
-    "elo_overall": 1516.6,
-    "elo_hard": 1442.4,
-    "elo_clay": 1517.4,
-    "elo_grass": 1486.5,
-    "hold_pct": 0.507,
-    "break_pct": 0.408,
-    "form_score": 0.7,
-    "form_json": "[1,1,0,1,1,0,1,0,1,1]",
-    "current_rank": 209,
-    "current_rank_points": 343,
-    "matches_played": 52
-  },
-  {
     "player_id": "espn_15949",
     "name": "Tiago Torres",
     "tour": "ATP",
@@ -7120,6 +7104,22 @@
     "matches_played": 2
   },
   {
+    "player_id": "214189",
+    "name": "Alicia Herrero Linana",
+    "tour": "WTA",
+    "elo_overall": 1508.6,
+    "elo_hard": 1500,
+    "elo_clay": 1502.7,
+    "elo_grass": 1500,
+    "hold_pct": 0.75,
+    "break_pct": 0.101,
+    "form_score": 0.5,
+    "form_json": "[0,1,1,0]",
+    "current_rank": 402,
+    "current_rank_points": 153,
+    "matches_played": 4
+  },
+  {
     "player_id": "212531",
     "name": "Nicolas Arseneault",
     "tour": "ATP",
@@ -7182,6 +7182,22 @@
     "current_rank": 303,
     "current_rank_points": 226,
     "matches_played": 8
+  },
+  {
+    "player_id": "215571",
+    "name": "Guiomar Maristany Zuleta De Reales",
+    "tour": "WTA",
+    "elo_overall": 1507.5,
+    "elo_hard": 1473.4,
+    "elo_clay": 1524.4,
+    "elo_grass": 1500,
+    "hold_pct": 0.552,
+    "break_pct": 0.352,
+    "form_score": 0.5,
+    "form_json": "[0,1,0,0,0,0,1,1,1,1]",
+    "current_rank": 147,
+    "current_rank_points": 518,
+    "matches_played": 10
   },
   {
     "player_id": "202400",
@@ -8400,6 +8416,22 @@
     "matches_played": 100
   },
   {
+    "player_id": "220662",
+    "name": "Veronika Erjavec",
+    "tour": "WTA",
+    "elo_overall": 1500.2,
+    "elo_hard": 1449.2,
+    "elo_clay": 1530.9,
+    "elo_grass": 1486.4,
+    "hold_pct": 0.523,
+    "break_pct": 0.245,
+    "form_score": 0.6,
+    "form_json": "[0,1,1,1,0,0,0,1,1,1]",
+    "current_rank": 84,
+    "current_rank_points": 873,
+    "matches_played": 26
+  },
+  {
     "player_id": "213547",
     "name": "Alex Santino Nunez Vera",
     "tour": "ATP",
@@ -9232,6 +9264,22 @@
     "matches_played": 2
   },
   {
+    "player_id": "214604",
+    "name": "Maria Lourdes Carle",
+    "tour": "WTA",
+    "elo_overall": 1497.1,
+    "elo_hard": 1442.4,
+    "elo_clay": 1505.2,
+    "elo_grass": 1486.5,
+    "hold_pct": 0.507,
+    "break_pct": 0.408,
+    "form_score": 0.6,
+    "form_json": "[1,0,1,1,0,1,0,1,1,0]",
+    "current_rank": 209,
+    "current_rank_points": 343,
+    "matches_played": 53
+  },
+  {
     "player_id": "222891",
     "name": "Maria Martinez Vaquero",
     "tour": "WTA",
@@ -9518,22 +9566,6 @@
     "current_rank": null,
     "current_rank_points": null,
     "matches_played": 2
-  },
-  {
-    "player_id": "201478",
-    "name": "Varvara Lepchenko",
-    "tour": "WTA",
-    "elo_overall": 1495.4,
-    "elo_hard": 1455.2,
-    "elo_clay": 1517.4,
-    "elo_grass": 1500,
-    "hold_pct": 0.612,
-    "break_pct": 0.297,
-    "form_score": 0.6,
-    "form_json": "[0,1,1,1,1,0,0,0,1,1]",
-    "current_rank": 169,
-    "current_rank_points": 450,
-    "matches_played": 22
   },
   {
     "player_id": "111455",
@@ -10336,22 +10368,6 @@
     "matches_played": 1
   },
   {
-    "player_id": "220733",
-    "name": "Carole Monnet",
-    "tour": "WTA",
-    "elo_overall": 1489.6,
-    "elo_hard": 1491.9,
-    "elo_clay": 1475.4,
-    "elo_grass": 1500,
-    "hold_pct": 0.559,
-    "break_pct": 0.245,
-    "form_score": 0.5,
-    "form_json": "[1,0,0,1,0,0,1,0,1,1]",
-    "current_rank": 196,
-    "current_rank_points": 377,
-    "matches_played": 14
-  },
-  {
     "player_id": "220757",
     "name": "Lia Karatancheva",
     "tour": "WTA",
@@ -10670,22 +10686,6 @@
     "current_rank": 642,
     "current_rank_points": 70,
     "matches_played": 6
-  },
-  {
-    "player_id": "215571",
-    "name": "Guiomar Maristany Zuleta De Reales",
-    "tour": "WTA",
-    "elo_overall": 1488,
-    "elo_hard": 1473.4,
-    "elo_clay": 1512.2,
-    "elo_grass": 1500,
-    "hold_pct": 0.552,
-    "break_pct": 0.352,
-    "form_score": 0.44,
-    "form_json": "[0,1,0,0,0,0,1,1,1]",
-    "current_rank": 147,
-    "current_rank_points": 518,
-    "matches_played": 9
   },
   {
     "player_id": "261038",
@@ -15408,22 +15408,6 @@
     "matches_played": 1
   },
   {
-    "player_id": "220662",
-    "name": "Veronika Erjavec",
-    "tour": "WTA",
-    "elo_overall": 1479.7,
-    "elo_hard": 1449.2,
-    "elo_clay": 1520.4,
-    "elo_grass": 1486.4,
-    "hold_pct": 0.523,
-    "break_pct": 0.245,
-    "form_score": 0.5,
-    "form_json": "[0,0,1,1,1,0,0,0,1,1]",
-    "current_rank": 84,
-    "current_rank_points": 873,
-    "matches_played": 25
-  },
-  {
     "player_id": "105373",
     "name": "Martin Klizan",
     "tour": "ATP",
@@ -19070,6 +19054,22 @@
     "current_rank": 278,
     "current_rank_points": 256,
     "matches_played": 4
+  },
+  {
+    "player_id": "220733",
+    "name": "Carole Monnet",
+    "tour": "WTA",
+    "elo_overall": 1469.1,
+    "elo_hard": 1491.9,
+    "elo_clay": 1464.9,
+    "elo_grass": 1500,
+    "hold_pct": 0.559,
+    "break_pct": 0.245,
+    "form_score": 0.4,
+    "form_json": "[0,0,1,0,0,1,0,1,1,0]",
+    "current_rank": 196,
+    "current_rank_points": 377,
+    "matches_played": 15
   },
   {
     "player_id": "222667",
