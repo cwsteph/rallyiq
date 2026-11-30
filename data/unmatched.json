@@ -2,7 +2,6 @@
  "tournaments": [
   "ATIK Antalya Open",
   "Adana Open",
-  "American Tennis Open Miami",
   "Angola Ladies Open",
   "Austin 125",
   "Axeria Open 2026 powered by Intaro Sport",
@@ -26,8 +25,10 @@
   "Montreux Nestlé Open",
   "Nitto ATP Finals",
   "Odlum Brown VanOpen",
+  "Open Angers Loire Trélazé",
   "Open delle Puglie Trofeo",
   "Queretaro Open",
+  "Quito Open",
   "Reto Win Tennis Cali Open",
   "Rolex Paris Masters",
   "Rolex Shanghai Masters",
@@ -39,5 +40,5 @@
   "Valle D'Aosta Ladies Open",
   "Zavarovalnica Triglav Ljubljana"
  ],
- "droppedRows": 1172
+ "droppedRows": 1179
 }
