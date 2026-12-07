@@ -651,8 +651,8 @@
     "break_pct": 0.329,
     "form_score": 0.8,
     "form_json": "[1,1,1,0,1,1,1,1,1,0]",
-    "current_rank": 53,
-    "current_rank_points": 1097,
+    "current_rank": 50,
+    "current_rank_points": 1124,
     "matches_played": 68
   },
   {
@@ -924,7 +924,7 @@
     "form_score": 0.8,
     "form_json": "[1,1,0,0,1,1,1,1,1,1]",
     "current_rank": 12,
-    "current_rank_points": 3001,
+    "current_rank_points": 2987,
     "matches_played": 39
   },
   {
@@ -987,7 +987,7 @@
     "break_pct": 0.282,
     "form_score": 0.7,
     "form_json": "[1,0,1,1,1,1,0,1,1,0]",
-    "current_rank": 46,
+    "current_rank": 45,
     "current_rank_points": 1153,
     "matches_played": 107
   },
@@ -1115,7 +1115,7 @@
     "break_pct": 0.345,
     "form_score": 0.5,
     "form_json": "[1,1,1,1,0,0,0,0,1,0]",
-    "current_rank": 49,
+    "current_rank": 48,
     "current_rank_points": 1133,
     "matches_played": 191
   },
@@ -1227,7 +1227,7 @@
     "break_pct": 0.375,
     "form_score": 0.7,
     "form_json": "[1,0,0,1,1,1,1,1,1,0]",
-    "current_rank": 47,
+    "current_rank": 46,
     "current_rank_points": 1143,
     "matches_played": 207
   },
@@ -1323,7 +1323,7 @@
     "break_pct": 0.318,
     "form_score": 0.6,
     "form_json": "[1,1,1,1,1,0,0,1,0,0]",
-    "current_rank": 82,
+    "current_rank": 81,
     "current_rank_points": 869,
     "matches_played": 158
   },
@@ -1403,7 +1403,7 @@
     "break_pct": 0.368,
     "form_score": 0.5,
     "form_json": "[0,1,0,0,0,1,1,1,1,0]",
-    "current_rank": 108,
+    "current_rank": 107,
     "current_rank_points": 709,
     "matches_played": 156
   },
@@ -1595,7 +1595,7 @@
     "break_pct": 0.353,
     "form_score": 0.5,
     "form_json": "[1,0,1,0,0,1,1,0,1,0]",
-    "current_rank": 68,
+    "current_rank": 67,
     "current_rank_points": 968,
     "matches_played": 121
   },
@@ -1643,7 +1643,7 @@
     "break_pct": 0.329,
     "form_score": 0.5,
     "form_json": "[0,1,0,0,1,1,1,0,1,0]",
-    "current_rank": 50,
+    "current_rank": 49,
     "current_rank_points": 1125,
     "matches_played": 178
   },
@@ -1675,7 +1675,7 @@
     "break_pct": 0.357,
     "form_score": 0.5,
     "form_json": "[1,1,0,1,0,0,1,1,0,0]",
-    "current_rank": 57,
+    "current_rank": 56,
     "current_rank_points": 1076,
     "matches_played": 218
   },
@@ -1707,7 +1707,7 @@
     "break_pct": 0.321,
     "form_score": 0.6,
     "form_json": "[0,0,1,1,0,1,1,1,1,0]",
-    "current_rank": 54,
+    "current_rank": 53,
     "current_rank_points": 1091,
     "matches_played": 37
   },
@@ -1739,8 +1739,8 @@
     "break_pct": 0.335,
     "form_score": 0.5,
     "form_json": "[0,1,0,1,1,0,0,1,1,0]",
-    "current_rank": 45,
-    "current_rank_points": 1164,
+    "current_rank": 59,
+    "current_rank_points": 1059,
     "matches_played": 139
   },
   {
@@ -1755,7 +1755,7 @@
     "break_pct": 0.347,
     "form_score": 0.6,
     "form_json": "[0,1,1,1,0,0,1,1,1,0]",
-    "current_rank": 78,
+    "current_rank": 77,
     "current_rank_points": 895,
     "matches_played": 28
   },
@@ -1787,7 +1787,7 @@
     "break_pct": 0.245,
     "form_score": 0.8,
     "form_json": "[1,1,1,1,1,0,1,1,1,0]",
-    "current_rank": 70,
+    "current_rank": 69,
     "current_rank_points": 937,
     "matches_played": 27
   },
@@ -1915,7 +1915,7 @@
     "break_pct": 0.589,
     "form_score": 0.6,
     "form_json": "[1,0,0,1,1,1,0,1,1,0]",
-    "current_rank": 128,
+    "current_rank": 129,
     "current_rank_points": 615,
     "matches_played": 20
   },
@@ -2011,7 +2011,7 @@
     "break_pct": 0.337,
     "form_score": 0.4,
     "form_json": "[0,1,1,0,1,0,1,0,0,0]",
-    "current_rank": 109,
+    "current_rank": 108,
     "current_rank_points": 699,
     "matches_played": 104
   },
@@ -2091,7 +2091,7 @@
     "break_pct": 0.396,
     "form_score": 0.3,
     "form_json": "[1,0,1,0,0,0,0,1,0,0]",
-    "current_rank": 69,
+    "current_rank": 68,
     "current_rank_points": 953,
     "matches_played": 176
   },
@@ -2187,7 +2187,7 @@
     "break_pct": 0.395,
     "form_score": 0.4,
     "form_json": "[1,0,0,1,0,1,0,0,1,0]",
-    "current_rank": 86,
+    "current_rank": 85,
     "current_rank_points": 853,
     "matches_played": 48
   },
@@ -2203,7 +2203,7 @@
     "break_pct": 0.309,
     "form_score": 0.7,
     "form_json": "[0,0,1,1,0,1,1,1,1,1]",
-    "current_rank": 67,
+    "current_rank": 66,
     "current_rank_points": 972,
     "matches_played": 96
   },
@@ -2379,8 +2379,8 @@
     "break_pct": 0.542,
     "form_score": 0.6,
     "form_json": "[0,0,1,1,1,1,0,1,1,0]",
-    "current_rank": 110,
-    "current_rank_points": 697,
+    "current_rank": 114,
+    "current_rank_points": 684,
     "matches_played": 26
   },
   {
@@ -2523,7 +2523,7 @@
     "break_pct": 0.268,
     "form_score": 0.6,
     "form_json": "[1,1,1,1,0,0,0,1,1,0]",
-    "current_rank": 133,
+    "current_rank": 134,
     "current_rank_points": 592,
     "matches_played": 80
   },
@@ -2555,7 +2555,7 @@
     "break_pct": 0.295,
     "form_score": 0.5,
     "form_json": "[1,0,0,1,1,1,0,0,1,0]",
-    "current_rank": 83,
+    "current_rank": 82,
     "current_rank_points": 868,
     "matches_played": 134
   },
@@ -2683,7 +2683,7 @@
     "break_pct": 0.543,
     "form_score": 0.6,
     "form_json": "[0,1,1,1,1,0,0,1,1,0]",
-    "current_rank": 138,
+    "current_rank": 139,
     "current_rank_points": 566,
     "matches_played": 13
   },
@@ -2875,8 +2875,8 @@
     "break_pct": 0.367,
     "form_score": 0.7,
     "form_json": "[1,1,1,1,0,0,1,1,1,0]",
-    "current_rank": 132,
-    "current_rank_points": 595,
+    "current_rank": 130,
+    "current_rank_points": 607,
     "matches_played": 44
   },
   {
@@ -3051,7 +3051,7 @@
     "break_pct": 0.315,
     "form_score": 0.6,
     "form_json": "[0,1,1,1,1,1,1,0,0,0]",
-    "current_rank": 48,
+    "current_rank": 47,
     "current_rank_points": 1137,
     "matches_played": 113
   },
@@ -3179,7 +3179,7 @@
     "break_pct": 0.35,
     "form_score": 0.3,
     "form_json": "[1,0,0,0,1,1,0,0,0,0]",
-    "current_rank": 72,
+    "current_rank": 71,
     "current_rank_points": 931,
     "matches_played": 166
   },
@@ -3307,8 +3307,8 @@
     "break_pct": 0.339,
     "form_score": 0.7,
     "form_json": "[1,0,1,0,0,1,1,1,1,1]",
-    "current_rank": 85,
-    "current_rank_points": 854,
+    "current_rank": 86,
+    "current_rank_points": 853,
     "matches_played": 109
   },
   {
@@ -3387,8 +3387,8 @@
     "break_pct": 0.42,
     "form_score": 0.4,
     "form_json": "[1,1,0,0,1,1,0,0,0,0]",
-    "current_rank": 96,
-    "current_rank_points": 785,
+    "current_rank": 109,
+    "current_rank_points": 698,
     "matches_played": 46
   },
   {
@@ -3803,8 +3803,8 @@
     "break_pct": 0.332,
     "form_score": 0.4,
     "form_json": "[0,0,0,1,1,0,0,1,1,0]",
-    "current_rank": 77,
-    "current_rank_points": 898,
+    "current_rank": 83,
+    "current_rank_points": 867,
     "matches_played": 64
   },
   {
@@ -3851,7 +3851,7 @@
     "break_pct": 0.349,
     "form_score": 0.3,
     "form_json": "[0,0,1,0,0,0,1,0,1,0]",
-    "current_rank": 106,
+    "current_rank": 104,
     "current_rank_points": 730,
     "matches_played": 52
   },
@@ -3883,7 +3883,7 @@
     "break_pct": 0.31,
     "form_score": 0.3,
     "form_json": "[0,0,1,0,1,1,0,0,0,0]",
-    "current_rank": 58,
+    "current_rank": 57,
     "current_rank_points": 1074,
     "matches_played": 170
   },
@@ -3899,8 +3899,8 @@
     "break_pct": 0.427,
     "form_score": 0.6,
     "form_json": "[1,1,0,1,0,1,1,0,1,0]",
-    "current_rank": 131,
-    "current_rank_points": 597,
+    "current_rank": 137,
+    "current_rank_points": 572,
     "matches_played": 20
   },
   {
@@ -3931,8 +3931,8 @@
     "break_pct": 0.245,
     "form_score": 0.7,
     "form_json": "[1,1,0,0,0,1,1,1,1,1]",
-    "current_rank": 141,
-    "current_rank_points": 556,
+    "current_rank": 149,
+    "current_rank_points": 531,
     "matches_played": 28
   },
   {
@@ -3963,7 +3963,7 @@
     "break_pct": 0.252,
     "form_score": 0.5,
     "form_json": "[0,0,1,1,0,1,1,0,1,0]",
-    "current_rank": 127,
+    "current_rank": 128,
     "current_rank_points": 616,
     "matches_played": 18
   },
@@ -3979,8 +3979,8 @@
     "break_pct": 0.394,
     "form_score": 0.5,
     "form_json": "[0,0,1,0,1,1,0,1,1,0]",
-    "current_rank": 1486,
-    "current_rank_points": 3,
+    "current_rank": 124,
+    "current_rank_points": 637,
     "matches_played": 95
   },
   {
@@ -3995,8 +3995,8 @@
     "break_pct": 0.352,
     "form_score": 0.6,
     "form_json": "[1,1,1,1,1,0,1,0,0,0]",
-    "current_rank": 66,
-    "current_rank_points": 996,
+    "current_rank": 72,
+    "current_rank_points": 930,
     "matches_played": 91
   },
   {
@@ -4075,7 +4075,7 @@
     "break_pct": 0.365,
     "form_score": 0.4,
     "form_json": "[0,0,1,1,0,1,1,0,0,0]",
-    "current_rank": 55,
+    "current_rank": 54,
     "current_rank_points": 1090,
     "matches_played": 76
   },
@@ -4379,8 +4379,8 @@
     "break_pct": 0.485,
     "form_score": 0.56,
     "form_json": "[0,0,1,1,1,1,0,1,0]",
-    "current_rank": 120,
-    "current_rank_points": 654,
+    "current_rank": 121,
+    "current_rank_points": 648,
     "matches_played": 9
   },
   {
@@ -4811,8 +4811,8 @@
     "break_pct": 0.301,
     "form_score": 0.3,
     "form_json": "[0,1,1,0,1,0,0,0,0,0]",
-    "current_rank": 104,
-    "current_rank_points": 757,
+    "current_rank": 95,
+    "current_rank_points": 791,
     "matches_played": 153
   },
   {
@@ -4923,7 +4923,7 @@
     "break_pct": 0.26,
     "form_score": 0.4,
     "form_json": "[0,1,0,1,0,0,0,1,1,0]",
-    "current_rank": 59,
+    "current_rank": 58,
     "current_rank_points": 1064,
     "matches_played": 139
   },
@@ -4955,7 +4955,7 @@
     "break_pct": 0.2,
     "form_score": 0.5,
     "form_json": "[0,1,1,1,1,1,0,0,0,0]",
-    "current_rank": 144,
+    "current_rank": 145,
     "current_rank_points": 539,
     "matches_played": 12
   },
@@ -5035,7 +5035,7 @@
     "break_pct": 0.34,
     "form_score": 0.3,
     "form_json": "[0,1,0,1,0,1,0,0,0,0]",
-    "current_rank": 79,
+    "current_rank": 78,
     "current_rank_points": 886,
     "matches_played": 39
   },
@@ -5179,7 +5179,7 @@
     "break_pct": 0.439,
     "form_score": 0.3,
     "form_json": "[1,1,0,0,1,0,0,0,0,0]",
-    "current_rank": 80,
+    "current_rank": 79,
     "current_rank_points": 886,
     "matches_played": 33
   },
@@ -6427,7 +6427,7 @@
     "break_pct": 0.29,
     "form_score": 0.6,
     "form_json": "[0,1,1,1,1,0,0,1,1,0]",
-    "current_rank": 114,
+    "current_rank": 112,
     "current_rank_points": 685,
     "matches_played": 74
   },
@@ -6651,7 +6651,7 @@
     "break_pct": 0.208,
     "form_score": 0.5,
     "form_json": "[1,0,0,1,1,1,1,0,0,0]",
-    "current_rank": 113,
+    "current_rank": 111,
     "current_rank_points": 690,
     "matches_played": 20
   },
@@ -6699,7 +6699,7 @@
     "break_pct": 0.2,
     "form_score": 0.6,
     "form_json": "[1,1,0,1,0]",
-    "current_rank": 142,
+    "current_rank": 143,
     "current_rank_points": 555,
     "matches_played": 5
   },
@@ -6859,7 +6859,7 @@
     "break_pct": 0.327,
     "form_score": 0.7,
     "form_json": "[1,1,1,1,0,1,1,1,0,0]",
-    "current_rank": 129,
+    "current_rank": 131,
     "current_rank_points": 603,
     "matches_played": 172
   },
@@ -7051,7 +7051,7 @@
     "break_pct": 0.315,
     "form_score": 0.4,
     "form_json": "[0,1,0,0,1,0,0,1,1,0]",
-    "current_rank": 145,
+    "current_rank": 147,
     "current_rank_points": 531,
     "matches_played": 13
   },
@@ -7387,7 +7387,7 @@
     "break_pct": 0.24,
     "form_score": 0.5,
     "form_json": "[0,0,1,1,1,0,1,0,1,0]",
-    "current_rank": 137,
+    "current_rank": 138,
     "current_rank_points": 569,
     "matches_played": 13
   },
@@ -7483,8 +7483,8 @@
     "break_pct": 0.404,
     "form_score": 0.5,
     "form_json": "[0,1,0,1,1,1,0,0]",
-    "current_rank": 117,
-    "current_rank_points": 675,
+    "current_rank": 115,
+    "current_rank_points": 679,
     "matches_played": 8
   },
   {
@@ -7771,7 +7771,7 @@
     "break_pct": 0.389,
     "form_score": 0.4,
     "form_json": "[1,0,0,1,0,0,1,1,0,0]",
-    "current_rank": 118,
+    "current_rank": 117,
     "current_rank_points": 672,
     "matches_played": 41
   },
@@ -7915,7 +7915,7 @@
     "break_pct": 0.379,
     "form_score": 0.4,
     "form_json": "[0,1,1,0,1,0,1,0,0,0]",
-    "current_rank": 81,
+    "current_rank": 80,
     "current_rank_points": 874,
     "matches_played": 126
   },
@@ -7979,7 +7979,7 @@
     "break_pct": 0.35,
     "form_score": 0.3,
     "form_json": "[1,1,0,0,1,0,0,0,0,0]",
-    "current_rank": 56,
+    "current_rank": 55,
     "current_rank_points": 1087,
     "matches_played": 190
   },
@@ -8379,7 +8379,7 @@
     "break_pct": 0.405,
     "form_score": 0.4,
     "form_json": "[0,0,1,0,1,0,0,1,1,0]",
-    "current_rank": 111,
+    "current_rank": 110,
     "current_rank_points": 696,
     "matches_played": 52
   },
@@ -9083,8 +9083,8 @@
     "break_pct": 0.343,
     "form_score": 0.4,
     "form_json": "[0,0,0,1,1,1,0,1,0,0]",
-    "current_rank": 149,
-    "current_rank_points": 516,
+    "current_rank": 100,
+    "current_rank_points": 784,
     "matches_played": 156
   },
   {
@@ -9147,7 +9147,7 @@
     "break_pct": 0.323,
     "form_score": 0.2,
     "form_json": "[0,0,1,0,0,1,0,0,0,0]",
-    "current_rank": 105,
+    "current_rank": 103,
     "current_rank_points": 753,
     "matches_played": 83
   },
@@ -10139,7 +10139,7 @@
     "break_pct": 0.353,
     "form_score": 0.3,
     "form_json": "[1,0,0,0,0,0,1,0,1,0]",
-    "current_rank": 139,
+    "current_rank": 140,
     "current_rank_points": 565,
     "matches_played": 19
   },
@@ -10203,7 +10203,7 @@
     "break_pct": 0.2,
     "form_score": 0,
     "form_json": "[0]",
-    "current_rank": 107,
+    "current_rank": 105,
     "current_rank_points": 725,
     "matches_played": 1
   },
@@ -10315,7 +10315,7 @@
     "break_pct": 0.362,
     "form_score": 0.3,
     "form_json": "[1,0,0,0,1,0,0,0,1,0]",
-    "current_rank": 140,
+    "current_rank": 142,
     "current_rank_points": 561,
     "matches_played": 44
   },
@@ -10571,7 +10571,7 @@
     "break_pct": 0.344,
     "form_score": 0.33,
     "form_json": "[1,0,0]",
-    "current_rank": 143,
+    "current_rank": 144,
     "current_rank_points": 543,
     "matches_played": 3
   },
@@ -11947,7 +11947,7 @@
     "break_pct": 0.329,
     "form_score": 0.4,
     "form_json": "[0,1,0,1,0,1,0,1,0,0]",
-    "current_rank": 71,
+    "current_rank": 70,
     "current_rank_points": 932,
     "matches_played": 39
   },
@@ -15355,7 +15355,7 @@
     "break_pct": 0.343,
     "form_score": 0.5,
     "form_json": "[1,1,0,0,0,0,1,1,1,0]",
-    "current_rank": 148,
+    "current_rank": 150,
     "current_rank_points": 527,
     "matches_played": 81
   },
@@ -17019,8 +17019,8 @@
     "break_pct": 0.282,
     "form_score": 0.4,
     "form_json": "[0,1,0,1,0]",
-    "current_rank": 147,
-    "current_rank_points": 528,
+    "current_rank": 237,
+    "current_rank_points": 305,
     "matches_played": 5
   },
   {
@@ -17099,8 +17099,8 @@
     "break_pct": 0.385,
     "form_score": 0.4,
     "form_json": "[0,0,1,1,0,1,0,1,0,0]",
-    "current_rank": 112,
-    "current_rank_points": 694,
+    "current_rank": 118,
+    "current_rank_points": 670,
     "matches_played": 24
   },
   {
@@ -18379,7 +18379,7 @@
     "break_pct": 0.278,
     "form_score": 0.5,
     "form_json": "[0,1,1,0,1,1,1,0,0,0]",
-    "current_rank": 121,
+    "current_rank": 120,
     "current_rank_points": 648,
     "matches_played": 18
   },
@@ -20139,7 +20139,7 @@
     "break_pct": 0.425,
     "form_score": 0.5,
     "form_json": "[1,1,0,1,1,0,0,1,0,0]",
-    "current_rank": 103,
+    "current_rank": 102,
     "current_rank_points": 761,
     "matches_played": 15
   },
@@ -21003,7 +21003,7 @@
     "break_pct": 0.338,
     "form_score": 0.2,
     "form_json": "[0,0,1,1,0,0,0,0,0,0]",
-    "current_rank": 146,
+    "current_rank": 148,
     "current_rank_points": 531,
     "matches_played": 16
   },
@@ -21291,8 +21291,8 @@
     "break_pct": 0.345,
     "form_score": 0.5,
     "form_json": "[1,0,0,0,1,1,1,1,0,0]",
-    "current_rank": 95,
-    "current_rank_points": 795,
+    "current_rank": 96,
+    "current_rank_points": 782,
     "matches_played": 32
   },
   {
@@ -22059,7 +22059,7 @@
     "break_pct": 0.344,
     "form_score": 0.2,
     "form_json": "[0,0,1,0,0,0,0,0,1,0]",
-    "current_rank": 115,
+    "current_rank": 113,
     "current_rank_points": 685,
     "matches_played": 76
   },
@@ -23483,8 +23483,8 @@
     "break_pct": 0.213,
     "form_score": 0.3,
     "form_json": "[0,0,1,0,0,1,1,0,0,0]",
-    "current_rank": 150,
-    "current_rank_points": 515,
+    "current_rank": 141,
+    "current_rank_points": 562,
     "matches_played": 11
   },
   {
@@ -24155,8 +24155,8 @@
     "break_pct": 0.302,
     "form_score": 0.2,
     "form_json": "[0,0,1,0,1,0,0,0,0,0]",
-    "current_rank": 134,
-    "current_rank_points": 591,
+    "current_rank": 132,
+    "current_rank_points": 602,
     "matches_played": 53
   },
   {
@@ -24843,7 +24843,7 @@
     "break_pct": 0.241,
     "form_score": 0.5,
     "form_json": "[1,0,0,1,1,1,0,0,1,0]",
-    "current_rank": 130,
+    "current_rank": 133,
     "current_rank_points": 599,
     "matches_played": 25
   },
@@ -24923,8 +24923,8 @@
     "break_pct": 0.251,
     "form_score": 0.4,
     "form_json": "[1,0,1,0,0,1,0,0,1,0]",
-    "current_rank": 102,
-    "current_rank_points": 762,
+    "current_rank": 106,
+    "current_rank_points": 714,
     "matches_played": 55
   },
   {
@@ -25211,8 +25211,8 @@
     "break_pct": 0.31,
     "form_score": 0.3,
     "form_json": "[0,1,1,0,0,0,0,0,1,0]",
-    "current_rank": 110,
-    "current_rank_points": 701,
+    "current_rank": 146,
+    "current_rank_points": 533,
     "matches_played": 21
   },
   {
@@ -26715,8 +26715,8 @@
     "break_pct": 0.197,
     "form_score": 0.1,
     "form_json": "[0,0,0,1,0,0,0,0,0,0]",
-    "current_rank": 124,
-    "current_rank_points": 638,
+    "current_rank": 127,
+    "current_rank_points": 624,
     "matches_played": 18
   },
   {
