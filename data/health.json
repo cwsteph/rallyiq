@@ -1,21 +1,21 @@
 {
   "app": "rallyiq",
-  "generated": "2026-12-07T20:38:34.074Z",
+  "generated": "2026-12-08T19:24:37.835Z",
   "feeds": {
     "slate": {
-      "lastSuccess": "2026-12-07T20:38:34.074Z",
-      "records": 4,
+      "lastSuccess": "2026-12-08T19:24:37.835Z",
+      "records": 12,
       "maxAgeHours": 36,
       "status": "ok"
     },
     "ratings": {
-      "lastSuccess": "2026-12-07T20:38:33.538Z",
+      "lastSuccess": "2026-12-08T19:24:37.130Z",
       "records": 1678,
       "maxAgeHours": 72,
       "status": "ok"
     },
     "results": {
-      "lastSuccess": "2026-12-07T20:38:32.933Z",
+      "lastSuccess": "2026-12-08T19:24:36.287Z",
       "records": 4293,
       "maxAgeHours": 36,
       "status": "ok"
