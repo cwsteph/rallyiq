@@ -1,32 +1,17 @@
 [
   {
-    "match_id": "espn_187617",
+    "match_id": "espn_187618",
     "tournament": "Open BLS de Limoges",
     "surface": "Hard",
-    "round": "SF",
+    "round": "F",
     "best_of": 3,
     "tour": "WTA",
-    "match_date": "2026-12-19",
-    "scheduled_time": "15:30",
-    "player1_id": "201533",
-    "player1_name": "Zhang Shuai",
+    "match_date": "2026-12-20",
+    "scheduled_time": "14:30",
+    "player1_id": "220466",
+    "player1_name": "Joanna Garland",
     "player2_id": "206420",
     "player2_name": "Ekaterina Alexandrova",
-    "source": "espn-wta"
-  },
-  {
-    "match_id": "espn_187616",
-    "tournament": "Open BLS de Limoges",
-    "surface": "Hard",
-    "round": "SF",
-    "best_of": 3,
-    "tour": "WTA",
-    "match_date": "2026-12-19",
-    "scheduled_time": "17:30",
-    "player1_id": "213889",
-    "player1_name": "Greet Minnen",
-    "player2_id": "220466",
-    "player2_name": "Joanna Garland",
     "source": "espn-wta"
   }
 ]
