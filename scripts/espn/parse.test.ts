@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseScoreboard, competitorId, isQualifying } from "./parse.ts";
+import { parseScoreboard, competitorId, isQualifying, activeEvents } from "./parse.ts";
 
 const fixture = (n: string) =>
   JSON.parse(readFileSync(new URL(`./__fixtures__/${n}.json`, import.meta.url), "utf8"));
@@ -136,4 +136,30 @@ test("the same competition parses identically from either endpoint", () => {
     assert.deepEqual(m, other, `competition ${m.competition_id} differs by endpoint`);
   }
   assert.ok(compared > 0, "the fixtures should share competitions");
+});
+
+test("activeEvents: the off-season payload has nothing in play", () => {
+  // Captured 2026-12-22: the only event is the Next Gen Finals, which ended 12/14.
+  const { events } = fixture("scoreboard-offseason-atp");
+  assert.equal(activeEvents(events, Date.parse("2026-12-22T14:00:00Z")), 0);
+  assert.equal(activeEvents(fixture("scoreboard-empty").events), 0);
+});
+
+test("activeEvents: an event inside the window is active, so an empty slate must fail", () => {
+  const { events } = fixture("scoreboard-offseason-atp");
+  assert.equal(activeEvents(events, Date.parse("2026-12-11T14:00:00Z")), 1, "mid-event");
+  assert.equal(activeEvents(events, Date.parse("2026-12-08T14:00:00Z")), 1, "starts within 2 days");
+  assert.equal(activeEvents(events, Date.parse("2026-12-01T14:00:00Z")), 0, "starts beyond the horizon");
+});
+
+test("activeEvents errs toward active when the window is unknown", () => {
+  const now = Date.parse("2026-09-01T12:00:00Z");
+  assert.equal(activeEvents([{ name: "no dates" }], now), 1);
+  assert.equal(activeEvents([{ date: "2026-08-24T04:00Z" }], now), 1, "started, no end date");
+  assert.equal(activeEvents([{ date: "2026-10-01T04:00Z" }], now), 0, "no end date, not started");
+});
+
+test("activeEvents throws on a payload with no events array", () => {
+  assert.throws(() => activeEvents(undefined), /no events array/);
+  assert.throws(() => activeEvents({}), /no events array/);
 });

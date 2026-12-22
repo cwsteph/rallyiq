@@ -126,3 +126,25 @@ export function parseScoreboard(
 
   return { matches, unknownSurfaces: [...unknown] };
 }
+
+/**
+ * Counts the events in a live scoreboard payload whose date window overlaps
+ * [now, now + horizonDays]. Zero means nothing is being played, so an empty
+ * slate is the truth (off-season, or a gap between tournaments). Anything
+ * above zero means an empty slate is a parse or feed failure.
+ *
+ * When unsure it errs toward "active", so the caller fails loudly instead of
+ * publishing a false empty slate: no parseable start counts as active, and so
+ * does an event with no end date once it has started.
+ */
+export function activeEvents(events: unknown, now: number = Date.now(), horizonDays = 2): number {
+  if (!Array.isArray(events)) throw new Error("scoreboard payload has no events array");
+  const horizon = now + horizonDays * 86_400_000;
+  return events.filter((e: any) => {
+    const start = Date.parse(e?.date);
+    const end = Date.parse(e?.endDate);
+    if (Number.isNaN(start)) return true;
+    if (Number.isNaN(end)) return start <= horizon;
+    return start <= horizon && end >= now;
+  }).length;
+}

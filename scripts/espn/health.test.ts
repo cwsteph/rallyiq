@@ -49,6 +49,17 @@ test("writeHealth refuses to record a zero-record feed", () => {
   );
 });
 
+test("writeHealth records an explicitly allowed empty feed", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "health-"));
+  const p = path.join(dir, "health.json");
+  writeHealth(p, "rallyiq", { slate: { records: 0, maxAgeHours: 36, allowEmpty: true } }, AT);
+
+  const written = JSON.parse(readFileSync(p, "utf8"));
+  assert.equal(written.feeds.slate.records, 0);
+  assert.equal(written.feeds.slate.lastSuccess, AT);
+  assert.equal("allowEmpty" in written.feeds.slate, false, "the flag is an argument, not data");
+});
+
 test("a fresh feed is ok", () => {
   const h = health({ ratings: { lastSuccess: hoursBefore(2), records: 1647, maxAgeHours: 72 } });
   const out = evaluateHealth(h, AT);

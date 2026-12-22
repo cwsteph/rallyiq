@@ -28,14 +28,18 @@ export interface Evaluated {
  * Writing is itself an assertion: a feed that produced no records throws rather
  * than stamping a fresh timestamp. Recording success for an empty fetch is
  * exactly the lie that let six green workflow runs hide ten weeks of stale data.
+ *
+ * `allowEmpty` is the one exception, for a caller that has *proved* empty is
+ * correct (the slate in the off-season, with no event in progress).
  */
 export function writeHealth(
   path: string,
   app: string,
-  feeds: Record<string, { records: number; maxAgeHours: number }>,
+  feeds: Record<string, { records: number; maxAgeHours: number; allowEmpty?: boolean }>,
   now: string = new Date().toISOString(),
 ): Health {
   for (const [name, f] of Object.entries(feeds)) {
+    if (f.allowEmpty && f.records === 0) continue;
     if (!f.records || f.records <= 0) {
       throw new Error(`feed "${name}" reported zero records — refusing to write health`);
     }

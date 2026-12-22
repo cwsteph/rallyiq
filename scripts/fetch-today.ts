@@ -12,7 +12,7 @@
 import fs from 'fs'
 import path from 'path'
 import { createTodayResolver } from './espn/identity.ts'
-import { bestOf, competitorId } from './espn/parse.ts'
+import { activeEvents, bestOf, competitorId } from './espn/parse.ts'
 import { writeHealth } from './espn/health.ts'
 
 const DATA_DIR    = path.join(process.cwd(), 'data')
@@ -124,17 +124,14 @@ function normaliseRound(displayName: string): string {
 async function fetchESPN(
   tour: 'atp' | 'wta',
   resolver: ReturnType<typeof createTodayResolver>,
-): Promise<TodayMatch[]> {
+): Promise<{ matches: TodayMatch[]; active: number }> {
   const url = `https://site.api.espn.com/apis/site/v2/sports/tennis/${tour}/scoreboard`
   console.log(`  Fetching ESPN ${tour.toUpperCase()}...`)
 
-  let data: any
-  try {
-    data = JSON.parse(await get(url))
-  } catch (e: any) {
-    console.warn(`  ESPN ${tour.toUpperCase()} failed: ${e.message}`)
-    return []
-  }
+  // Throws on HTTP, JSON and shape failures. It used to warn and return [],
+  // which made "ESPN is down" indistinguishable from "nothing is scheduled".
+  const data: any = JSON.parse(await get(url))
+  const active = activeEvents(data.events)
 
   const today = new Date().toISOString().slice(0, 10)
   const isWTA = tour === 'wta'
@@ -211,8 +208,8 @@ async function fetchESPN(
   cutoff.setDate(cutoff.getDate() + 2)
   const filtered = matches.filter(m => new Date(m.match_date) <= cutoff)
 
-  console.log(`  ESPN ${tour.toUpperCase()}: ${filtered.length} matches`)
-  return filtered
+  console.log(`  ESPN ${tour.toUpperCase()}: ${filtered.length} matches, ${active} active event(s)`)
+  return { matches: filtered, active }
 }
 
 // ── Manual override ───────────────────────────────────────────────────────────
@@ -259,20 +256,43 @@ async function main() {
 
   const resolver = createTodayResolver(loadRatings())
   let all: TodayMatch[] = []
+  let failed = 0
+  let active = 0
 
-  // 2. ESPN ATP
-  try { all.push(...await fetchESPN('atp', resolver)) }
-  catch (e: any) { console.warn('ESPN ATP error:', e.message) }
-
-  // 3. ESPN WTA
-  try { all.push(...await fetchESPN('wta', resolver)) }
-  catch (e: any) { console.warn('ESPN WTA error:', e.message) }
+  // 2. ESPN ATP, then WTA
+  for (const tour of ['atp', 'wta'] as const) {
+    try {
+      const r = await fetchESPN(tour, resolver)
+      all.push(...r.matches)
+      active += r.active
+    } catch (e: any) {
+      console.warn(`ESPN ${tour.toUpperCase()} error: ${e.message}`)
+      failed++
+    }
+  }
 
   const matches = dedup(all).sort((a, b) =>
     (a.scheduled_time ?? '99:99').localeCompare(b.scheduled_time ?? '99:99')
   )
 
+  if (matches.length === 0 && failed === 0 && active === 0) {
+    // Both tours answered and neither has an event in the window: the
+    // off-season, or a gap between tournaments. Publish the empty slate so the
+    // site stops showing last week's finished matches as today's, and stamp
+    // health so the run (and its ratings commit) goes through.
+    fs.writeFileSync(TODAY_PATH, '[]\n')
+    fs.writeFileSync(path.join(DATA_DIR, 'unmatched-today.json'), JSON.stringify({ players: [] }, null, 1) + '\n')
+    writeHealth(path.join(DATA_DIR, 'health.json'), 'rallyiq', {
+      slate: { records: 0, maxAgeHours: 36, allowEmpty: true },
+    })
+    console.log('\n✓ No event in play on either tour through the next 2 days: published an empty slate')
+    return
+  }
+
   if (matches.length === 0) {
+    console.error(failed
+      ? `\n${failed} ESPN fetch(es) failed.`
+      : `\n${active} event(s) in play but no scheduled singles parsed. The payload shape may have changed.`)
     // Exit non-zero, not warn-and-return. The workflow's guard is
     // `test -s data/today.json`, which passes on the *previous* run's file, so
     // returning 0 here let an empty fetch keep serving a stale slate under a
